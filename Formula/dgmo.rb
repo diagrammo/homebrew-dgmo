@@ -1,8 +1,8 @@
 class Dgmo < Formula
   desc "Render .dgmo diagram files to PNG or SVG from the terminal"
   homepage "https://github.com/diagrammo/dgmo"
-  url "https://registry.npmjs.org/@diagrammo/dgmo-cli/-/dgmo-cli-0.105.0.tgz"
-  sha256 "d5fa4409747d8b3eb448c0f81b7ec18114fb006dd12b484eef200f21754b33ee"
+  url "https://registry.npmjs.org/@diagrammo/dgmo-cli/-/dgmo-cli-0.106.0.tgz"
+  sha256 "f18e2c1fb5493fb15bb38d7bdf03372e053e5a5e07211af4704e646c6fdd6691"
   license "MIT"
 
   depends_on "node"
