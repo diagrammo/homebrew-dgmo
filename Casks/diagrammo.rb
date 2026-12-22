@@ -1,6 +1,6 @@
 cask "diagrammo" do
-  version "0.8.4"
-  sha256 "2aa892b4041d4acd2c1eea5eccdea0ee00fec8622fd8d1f176fc9c6c704f81b1"
+  version "0.78.0"
+  sha256 "c8bdc789b852ae804bcab0e4bbf6b44f29bf7f09747dc0bc132ade6437d3afde"
 
   url "https://github.com/diagrammo/releases/releases/download/v#{version}/Diagrammo_#{version}_aarch64.dmg"
   name "Diagrammo"

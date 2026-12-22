@@ -27,6 +27,6 @@ Until 2026-08-06 the MCP server was a vendored `resource` block staged as a sibl
 ## Stale, verified 2026-07-31
 
 - The README's maintainer notes still describe the manual bump and say the formula points at v0.2.6; it is well past that. Treat the workflow as the source of truth.
-- `Casks/diagrammo.rb` is pinned at app 0.8.4 from the single commit that added it (`16eb1f3`). Nothing bumps it — not the dgmo workflow, not `diagrammo-app/release.sh` — though its `livecheck` reads `diagrammo.app/latest.json`.
+- `Casks/diagrammo.rb` is bumped by `diagrammo-app/release.sh` (its "Homebrew cask" step, after the release is published; added 2026-12-22, #3314). Hand-bump: `version` plus the DMG's sha256 (`Diagrammo_<v>_aarch64.dmg`).
 
 Local check: `brew install --build-from-source Formula/dgmo.rb` then `brew test dgmo`.
